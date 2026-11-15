@@ -8,26 +8,23 @@ description: >-
 list: ~
 type: application
 authors:
-  -
-    name: Ralf Lang
+  - name: Ralf Lang
     user: lang
     email: lang@b1-systems.de
     active: true
     role: lead
-  -
-    name: Ben Klang
+  - name: Ben Klang
     user: bklang
     email: ~
     active: true
     role: lead
-  -
-    name: Jan Schneider
+  - name: Jan Schneider
     user: jan
     email: jan@horde.org
     active: true
     role: lead
 version:
-  release: 1.0.0-alpha4
+  release: 1.1.0-alpha
   api: 1.0.0alpha1
 state:
   release: alpha
