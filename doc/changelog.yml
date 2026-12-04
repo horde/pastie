@@ -1,28 +1,21 @@
 ---
-1.0.0alpha2:
-  api: 1.0.0alpha1
+1.0.0-alpha5:
+  api: 1.0.0-alpha5
   state:
     release: alpha
     api: alpha
-  date: 2021-07-04
+  date: 2026-12-04
   license:
     identifier: BSD-2-Clause
-    uri: http://www.horde.org/licenses/bsd
-  notes: |+
-1.0.0alpha1:
-  api: 1.0.0alpha1
-  state:
-    release: alpha
-    api: alpha
-  date: 2021-07-04
-  license:
-    identifier: BSD-2-Clause
-    uri: http://www.horde.org/licenses/bsd
-  notes: |
-    [rla] Package for H6 / composer installer.
-    [jan] Officially support PHP 7.
-    [rla] Minimal conversion for Horde 5.
-    [rla] Add Rdo storage driver.
+    uri: https://spdx.org/licenses/BSD-2-Clause.html
+  notes: |-
+    typo fix
+    Refactor: Use PastieConfig issue #1
+    refactor(config): Add an app specific ConfigState class and factory
+    chore: Update workflow dependency
+    update to PHP 8
+    docs: create/update conf.php.dist
+    docs: Clarify where to put local overrides
 1.0.0-alpha4:
   api: 1.0.0-alpha4
   state:
@@ -57,3 +50,27 @@
     Remove Null email address from composer.json
     Add CI job for satis repo update
     Development mode for pastie-1.0.0alpha3
+1.0.0alpha2:
+  api: 1.0.0alpha1
+  state:
+    release: alpha
+    api: alpha
+  date: 2021-07-04
+  license:
+    identifier: BSD-2-Clause
+    uri: http://www.horde.org/licenses/bsd
+  notes: ''
+1.0.0alpha1:
+  api: 1.0.0alpha1
+  state:
+    release: alpha
+    api: alpha
+  date: 2021-07-04
+  license:
+    identifier: BSD-2-Clause
+    uri: http://www.horde.org/licenses/bsd
+  notes: |
+    [rla] Package for H6 / composer installer.
+    [jan] Officially support PHP 7.
+    [rla] Minimal conversion for Horde 5.
+    [rla] Add Rdo storage driver.

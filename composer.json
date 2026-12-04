@@ -20,11 +20,11 @@
             "role": "lead"
         }
     ],
-    "time": "2026-03-07",
+    "time": "2026-12-04",
     "repositories": [],
     "require": {
         "horde/horde-installer-plugin": "dev-FRAMEWORK_6_0 || ^3 || ^2",
-        "php": "^7",
+        "php": "^8",
         "horde/horde": "^6 || dev-FRAMEWORK_6_0"
     },
     "require-dev": {},
@@ -32,17 +32,15 @@
     "autoload": {
         "psr-0": {
             "Pastie": "lib/"
+        },
+        "psr-4": {
+            "Horde\\Pastie\\": "src/"
         }
     },
     "autoload-dev": {},
     "config": {
         "allow-plugins": {
             "horde/horde-installer-plugin": true
-        }
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-FRAMEWORK_6_0": "1.x-dev"
         }
     }
 }
